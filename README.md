@@ -40,6 +40,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 - [Applied Research — Sozialstaat, Surplus und gesellschaftliche Wahrnehmung](research/applied-research/README.md) — German-language applied research case, four research strands, chain of blindness hypothesis, initiative and evidence register; distinct from foundational theory.
 
+- [The Dissolution of Gravity — Research Branch](research/2026-11-28-dissolution-of-gravity.md) — abstract investigation of the loss of binding resistance, alignment with emerging coherence, latent change potential, and catalytic transitions; distinct from the accumulation of power.
+
 ## Provenance and scope
 
 The initial digest and annotated discussion history were assembled from a ChatGPT research conversation held across **October 11–12, 2026**. Later notes cover subsequent conversations and linked research projects. These are research syntheses, **not independently validated theories**. The discussion history is an **annotated reconstruction**, **not a verbatim ChatGPT data export**, and distinguishes participant statements from reconstructed summaries.
