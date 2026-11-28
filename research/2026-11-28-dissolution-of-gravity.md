@@ -122,7 +122,57 @@ A test should specify the transition and boundary, identify the formerly binding
 
 No metric, threshold, numerical parameter or formal dynamic law is introduced at this stage. The branch is open for conceptual clarification and subsequent evidence.
 
-## IX. Relation to the research program
+## IX. Distributed consequences and recursive reconfiguration
+
+**Extension, November 28, 2026.** The investigation cannot be limited to the Manager who benefits from missing Gravity. All configurations that relied on the binding effect of the prior arrangement must enter the analysis.
+
+### 1. Gravity as constraint and enabling condition
+
+The same binding relationship can restrict the trajectory of one instance while securing a condition of persistence, specialization, cooperation or predictability for another. This does not redefine Gravity as all enabling capacity: it identifies the functional dependencies that may have developed around a particular constraint.
+
+Its dissolution may release capacity for some instances while exposing others to new maintenance requirements, loss of availability, uncertainty or previously mitigated risks. A particular restriction may disappear without increasing the total Grace of the system or of every participant.
+
+### 2. Distributed effects and propagation
+
+An established configuration embodies historical adaptation to the conditions under which it formed. Participants may have delegated functions, developed complementary capabilities and made commitments in reliance on those conditions.
+
+When a formerly binding condition disappears, the effects may propagate through dependencies to configurations not directly involved in the original transition. The resulting changes may include:
+
+- release or loss of enabling capacity;
+- changes in necessity, deployable surplus and the costs of maintenance and coordination;
+- loss, reuse or recombination of accumulated coherence;
+- alteration of the feasibility and legibility of alternative trajectories;
+- changes in the distribution of power and control over shared capacities.
+
+A change can be locally inexpensive for the initiating Manager while demanding extensive adaptation elsewhere. Distinguish actual removal of resistance from transfer of costs or constraints across actors, layers or time.
+
+### 3. The recursive formation of Gravity
+
+Dissolution can initiate more than a transition between two already defined configurations. The affected instances may reorganize in response to their altered conditions. New relationships, rules, commitments, roles and dependencies can form. Where stabilized arrangements become binding, they may generate new Gravity.
+
+A provisional sequence is:
+
+Established coherence and binding constraints → dissolution of a particular Gravity → distributed changes in enabling conditions → adaptation and reconfiguration → new accumulated coherence → new Gravity.
+
+This is not a universal cycle or fixed sequence. Processes can overlap, remain incomplete, produce incompatible configurations or restore older constraints. New Gravity need not resemble the former Gravity, and the resulting organization need not be more viable.
+
+The term **system-wide reconfiguration** denotes the possible scope of the consequences, not an assumption that every part of the system must change.
+
+### 4. Implications for examination
+
+The Manager's examination should extend beyond the intended transition to ask: **Who and what depends on the Gravity that is disappearing?** Identify the functions it previously secured, the downstream dependencies, the capacities required for adaptation, the distribution of costs and the conditions under which new binding arrangements arise.
+
+An important distinction remains between a change in actual constraints, an opening of new routes through newly available means, and the recognition of possibilities that already existed. Large-scale changes may combine all three. A common outward pattern is not evidence that their underlying mechanisms are identical.
+
+A possible test is to compare the affected trajectories and maintenance burdens of multiple dependent instances before, during and after a change in a binding condition, including those that did not seek the change. Track the formation of new constraints rather than treating the first opening as the final outcome.
+
+The central extension is:
+
+> The dissolution of Gravity can change the enabling conditions of all configurations dependent on its binding effect. Their subsequent reorganization can produce new accumulated coherence and new Gravity.
+
+This remains a research proposition. No new formal variables or universal dynamics are introduced.
+
+## X. Relation to the research program
 
 - [Scaling and Accumulated Coherence — Working Definition](scaling-and-accumulated-coherence-working-definition.md): formation and reuse of stabilized organization.
 - [Persistence, Surplus, and Responsibility](2026-10-25-persistence-surplus-responsibility-bridge.md): maintenance, dependencies, and delayed consequences.
@@ -132,4 +182,4 @@ No metric, threshold, numerical parameter or formal dynamic law is introduced at
 
 This is a new research branch, not yet a new principle in Life Basics. Concrete historical, political and other domain-specific examples are excluded from the abstract formulation; they may later serve as separate tests, not as definitions of the mechanism.
 
-*Provenance: abstract synthesis of the November 28, 2026 discussion on power through accumulated coherence, repeated alignment, missing Gravity and catalytic change. The source conversation remains authoritative for exact wording. Distinctions and test directions are provisional analytical elaborations, not independent empirical findings.*
+*Provenance: abstract synthesis of the November 28, 2026 discussion on power through accumulated coherence, repeated alignment, missing Gravity, catalytic change and distributed reconfiguration. The source conversation remains authoritative for exact wording. Distinctions and test directions are provisional analytical elaborations, not independent empirical findings.*
