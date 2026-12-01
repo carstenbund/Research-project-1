@@ -42,6 +42,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 - [The Dissolution of Gravity — Research Branch](research/2026-11-28-dissolution-of-gravity.md) — abstract investigation of the loss of binding resistance, alignment with emerging coherence, latent change potential, and catalytic transitions; distinct from the accumulation of power.
 
+- [Temporal Scale, Gravity, Pre-configuration and Consciousness — Research Digest](research/2026-12-01-temporal-scale-pre-configuration-and-consciousness.md) — temporal blindness, surplus as temporal bridging, communication as pre-enactment testing, the pebble analogy, and configuration freedom across passive, adaptive and representational systems.
+
 ## Provenance and scope
 
 The initial digest and annotated discussion history were assembled from a ChatGPT research conversation held across **October 11–12, 2026**. Later notes cover subsequent conversations and linked research projects. These are research syntheses, **not independently validated theories**. The discussion history is an **annotated reconstruction**, **not a verbatim ChatGPT data export**, and distinguishes participant statements from reconstructed summaries.
