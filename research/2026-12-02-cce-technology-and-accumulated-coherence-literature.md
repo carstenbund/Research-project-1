@@ -11,6 +11,30 @@ The subsequent comparison with Mesoudi and Thornton (2018) revealed substantial 
 
 Independent conceptual discovery is valuable, but chronological or textual resemblance alone cannot establish priority or independent derivation. The works below are comparative precedents discovered or discussed in this session, not a claim that the author read them before writing the 2025 essay.
 
+### Author's initial publication — primary research provenance (P01)
+
+**Bund, Carsten. *Living in the Bubble: Consciousness as Recursive Coherence*. Paperback.** Identified by the author as his initial publication containing the raw idea underlying this research. The Amazon listing screenshots supplied on 2 December 2026 show the author, title, subtitle, format and book overview. The exact publication date, publisher, ISBN/ASIN, edition and product URL are not visible in the supplied images and could not be independently established by the title search. Do not assign a publication year or establish its chronological relationship to the November 2025 essay without confirmation.
+
+**Original book overview (transcribed from the author's supplied listing; not a new summary):**
+
+> What makes our reality? Our Bubble? This book is a structured exploration of consciousness as recursive symbolic coherence—the idea that mind emerges from self-reinforcing symbolic loops connecting perception, memory, culture, and meaning. Through chapters on neuroscience (affective tagging, neuroplasticity), phenomenology of embodiment, cultural practices (language as compression, ritual as memory technology), the challenges of epistemic collapse and disinformation, and perspectives from quantum physics and theology, the work builds an integrative framework. It proposes that consciousness is not static representation but a dynamic, recursive process of symbol creation and compression that maintains coherence across individual and collective experience.
+
+**Retrospective comparison (2 December 2026; separate from the original formulation):**
+
+| Earlier formulation visible in the overview | Later research direction to compare |
+| --- | --- |
+| Recursive symbolic coherence; self-reinforcing symbolic loops | Recursive continuity and compatibility-dependent symbolic enactment |
+| Perception, memory, culture and meaning | Consciousness as a navigational instrument; operational integration of inherited coherence |
+| Language as compression | Operational compression and the formation of reusable higher-order units |
+| Ritual as memory technology | Cultural transmission, maintenance and participatory enactment |
+| Epistemic collapse and disinformation | Accumulated blindness, synchronization with reality and corrective capacity |
+| Individual and collective experience | Organization across scales and distributed dependencies |
+| Dynamic symbol creation and compression | Accumulated Coherence and the proposed cultural constitution of consciousness |
+
+The published description documents the earlier framing of the author's research: recursion, symbolic coherence, compression and the relationship between individual and collective experience are already explicit. It does not by itself establish the full later definitions of Symbolic Entity, Gravity, temporal surplus, educational pre-configuration or the cross-substrate mechanism. Those should be traced through their respective dated records and compared with the book's actual text when available.
+
+**Provenance boundary:** This entry preserves the original public-facing description as supplied by the author, not the complete book or an independent claim of scientific priority. The two screenshots are the source for this transcription; image files have not been copied into this repository. A full-text comparison and verified bibliographic record remain open.
+
 Internal starting points:
 - [Accumulated Coherence — working definition](scaling-and-accumulated-coherence-working-definition.md)
 - [Higher-order compression](Compression-higher-order.md)
