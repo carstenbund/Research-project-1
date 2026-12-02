@@ -124,3 +124,8 @@ The cultural and historical application is developed separately in [Cultural Dev
 **Added 24 November 2026.** The distinction between an encoded pattern, its carrier, compatible machinery, and resulting effects should also be examined outside human culture. The original viral-genome comparison provides a strong candidate; plasmids and executable programs offer additional cases. Prion conformational templating and ordinary receptor–ligand binding probe whether compatibility and structural propagation alone make the definition too broad. Institutions and civilizations probe the opposite boundary: a large collection of enacted symbolic patterns does not automatically constitute one higher-order entity.
 
 See [Symbolic Entities Across Scales — Comparative Cases and Boundary Tests](2026-11-24-symbolic-entities-cross-scale-boundary-tests.md) for the case matrix, discriminating protocol, and unresolved inclusion criteria. This cross-reference does **not** amend the definition above or assert that every nonliving influence on life is a symbolic entity.
+
+
+## Biological reference case — functional evolution (2 December 2026)
+
+The virus is the author's central reference case for separating instantiated symbolic identity, carrier, compatibility and enactment from the continuity of individual living instances. Viral gene transfer, incorporation and repurposing motivate the investigation of functional evolution across hosts and lineages. See [The Virus as a Reference Case for Functional Evolution](2026-12-02-virus-functional-evolution-and-configuration-gravity.md). This comparative note does not amend the definition above.
