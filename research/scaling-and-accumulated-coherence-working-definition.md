@@ -52,3 +52,8 @@ A practical research question follows: **Under what conditions does treating an 
 ---
 
 *This working definition records the user's proposed formulation, with the scope and testing qualifications separated so that the central thesis remains intact.*
+
+
+## Research bridge — functional evolution (2 December 2026)
+
+[The Virus as a Reference Case for Functional Evolution](2026-12-02-virus-functional-evolution-and-configuration-gravity.md) explores how established host coherence enables the emergence and enactment of symbolic patterns, how incorporated patterns can alter that coherence, and how disturbance can reopen configuration space without removing prevailing influences. Functional evolution is a proposed bridge, not a replacement for the scaling progression or a demonstrated universal law.
