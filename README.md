@@ -48,6 +48,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 - [The Virus as a Reference Case for Functional Evolution](research/2026-12-02-virus-functional-evolution-and-configuration-gravity.md) — symbolic identity and incarnation, origin independence, the Boltzmann boundary, cross-scale disturbance, configuration gravity, viral gene acquisition and incorporation, and the molecular-to-cultural functional evolution bridge.
 
+- [Recursive Coherence, Inverse Cascades and Categorical Scale Change](research/2026-12-05-recursive-coherence-inverse-cascades-and-categorical-scale-change.md) — December 5 discussion, physical inverse cascades, temporal regularity, fractal recursion, Anderson (1972), generative invariance across changing media and research tests.
+
 ## Provenance and scope
 
 The initial digest and annotated discussion history were assembled from a ChatGPT research conversation held across **October 11–12, 2026**. Later notes cover subsequent conversations and linked research projects. These are research syntheses, **not independently validated theories**. The discussion history is an **annotated reconstruction**, **not a verbatim ChatGPT data export**, and distinguishes participant statements from reconstructed summaries.
