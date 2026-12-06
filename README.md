@@ -50,6 +50,10 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 - [Recursive Coherence, Inverse Cascades and Categorical Scale Change](research/2026-12-05-recursive-coherence-inverse-cascades-and-categorical-scale-change.md) — December 5 discussion, physical inverse cascades, temporal regularity, fractal recursion, Anderson (1972), generative invariance across changing media and research tests.
 
+- [Symbolic Entity as Embodied Constraint — recognition and comparative literature](research/2026-12-06-symbolic-entity-embodied-constraint-literature.md) — descriptive/governing duality, constraint transfer, enabling constraints and comparative literature.
+
+- [W. Ross Ashby — Cybernetics and the Research Project 1 mapping](research/2026-12-06-ashby-cybernetics-research-mapping.md) — section-level mapping of constraint, variety, compression, learning, regulation, amplification and self-organization to the project concepts, with reading priorities and discriminating tests.
+
 ## Provenance and scope
 
 The initial digest and annotated discussion history were assembled from a ChatGPT research conversation held across **October 11–12, 2026**. Later notes cover subsequent conversations and linked research projects. These are research syntheses, **not independently validated theories**. The discussion history is an **annotated reconstruction**, **not a verbatim ChatGPT data export**, and distinguishes participant statements from reconstructed summaries.
