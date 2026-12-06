@@ -129,3 +129,7 @@ See [Symbolic Entities Across Scales — Comparative Cases and Boundary Tests](2
 ## Biological reference case — functional evolution (2 December 2026)
 
 The virus is the author's central reference case for separating instantiated symbolic identity, carrier, compatibility and enactment from the continuity of individual living instances. Viral gene transfer, incorporation and repurposing motivate the investigation of functional evolution across hosts and lineages. See [The Virus as a Reference Case for Functional Evolution](2026-12-02-virus-functional-evolution-and-configuration-gravity.md). This comparative note does not amend the definition above.
+
+## Complementary characterization — embodied constraint (6 December 2026)
+
+The author identifies constraint as a fundamental character of the symbolic entity: the same symbolic configuration may describe the gravity of a situation or participate in governing it, depending on the medium. This recognition opens comparative research into enabling constraints, constraint causation, biological organization and symbolic control. See [Symbolic Entity as Embodied Constraint — recognition and comparative literature](2026-12-06-symbolic-entity-embodied-constraint-literature.md). This is a complementary research direction, not a replacement of the working definition. Instantiation, applicability and enactment remain distinct; constraint is not necessarily a reduction of higher-order possibilities or thermodynamic entropy.
