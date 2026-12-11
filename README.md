@@ -4,6 +4,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 ## Foundational principles
 
+- [Surplus — Foundational Working Definition](research/surplus-working-definition.md) — operational capacity beyond existing necessities and commitments; independent terminology, boundaries, and separation of capacity from character, valuation and purpose.
+
 - [The Operational Foundation of Society — Working Principle](research/society-operational-foundation-working-principle.md) — adopted 11 December 2026; bidirectional surplus evaluation, alignment, stabilization and recursive societal enablement. Foundational within the research framework, not independently validated.
 
 ## Documents
