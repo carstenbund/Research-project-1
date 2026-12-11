@@ -69,7 +69,74 @@ The existing shared-substrate model (K) supplies one way to examine the return e
 
 The Garden of Eden principle describes the construction of enabling environments. Surplus detection and bidirectional evaluation describe their recognition and selection, while the present foundational principle connects repeated interactions to the production and maintenance of those environments themselves. Accumulated Coherence provides the scaling connection: established organization can become a reusable condition for further organization.
 
-## 6. Scope and failure conditions
+## 6. Surplus generation mechanisms — saving and directed investment
+
+**Foundational extension adopted 11 December 2026.** The author's emphasis is that surplus generation is usually not random: surplus must be managed, saved and invested in a direction if it is to pay off. This extends the preceding account of detection and exchange to the deliberate production of future surplus.
+
+Surplus can arise incidentally through favourable circumstances, inheritance, discovery or emergent cooperation. However, reliable and repeatable surplus generation requires attention to the conditions that produce it. The Manager does not merely discover a favourable environment; it can preserve capacity and deliberately change the environment in which future capacity becomes available.
+
+### I. Distinguish available surplus, saved resources, investment and return
+
+The existing Manager Theory defines available surplus componentwise as S_i(t) = C_i(t) A_i(t) [1 - U_i(t)], where C is durable capability, A its present availability and U the share already claimed by necessities and commitments. This remains unchanged.
+
+Saving retains presently available, storable resources or preserves future deployability rather than consuming them now. Money and stored materials can be carried across time; unused time itself cannot be stored, but can be directed into durable knowledge, tools, reserves or arrangements that release time later. Rest can preserve or restore availability. A reserve is therefore not interchangeable with the current flow of deployable surplus.
+
+Directed investment commits present capacity or retained resources to a selected future configuration. During construction, that commitment can reduce immediately available surplus. Its expected payoff is a later improvement in deployable capability, lower necessity or coordination cost, access to complementary capacity, greater resilience, or another specified benefit. A return may be material, temporal, relational, institutional or developmental; it need not be financial or accrue solely to the initiator.
+
+### II. Marked mechanisms of surplus generation
+
+| Mechanism | Operational effect | Example or qualification |
+| --- | --- | --- |
+| SG-01 — Stabilization and upkeep | Preserve productive conditions and avoid future losses | Maintain tools, health, skills and infrastructure; protection of surplus is distinct from new production. |
+| SG-02 — Saving and reserve formation | Carry storable resources or preserved capacity across time; bridge uncertainty and delayed returns | Retain materials or money; protect recovery and maintain buffers. Saving alone does not guarantee growth. |
+| SG-03 — Capability development | Increase durable capability C | Education, training, research, learning and specialization. |
+| SG-04 — Improved availability | Restore or increase deployability A | Recovery, reliable tools, removal of bottlenecks and suitable working conditions. |
+| SG-05 — Reduction of necessity and coordination burden | Reduce the share U claimed by upkeep or repeated coordination | Better processes, delegation, automation, shared services and reusable agreements; account for transferred costs. |
+| SG-06 — Complementarity and alignment | Combine heterogeneous capacities to enable outcomes unavailable separately | Cooperative work, division of labour, coordination across institutions. |
+| SG-07 — Prospective construction | Direct saved or available capacity into a future configuration that enables subsequent participation | Build a school, research programme, platform, public facility or other enabling structure before all participants are known or committed. |
+| SG-08 — Stabilization and reinvestment of returns | Convert realized benefits into enduring and renewed productive conditions | Return part of the gains to maintenance, reserves, capability or further directed investment. |
+
+These identifiers are a working classification, not new independent variables or claims that the mechanisms are disjoint. They consolidate existing stewardship, complementarity, Garden of Eden and accumulated-coherence mechanisms and explicitly mark saving and directed investment as temporal operations.
+
+### III. Consciousness and prospective coordination
+
+Through imagination, the Manager can represent a configuration involving multiple parties before those parties have met, agreed or even recognized the opportunity. Prediction allows preliminary examination of their possible requirements, capabilities, responses and benefits. A single Manager or a small group can initiate a programme, exteriorize it in plans or symbolic proposals, and invest surplus in constructing its prerequisites. Later participants can evaluate the resulting opportunity and independently choose to join, modify or decline it.
+
+The startup founder is one visible example, not the governing category. The same mechanism can operate in a family, school, research project, artistic initiative, infrastructure programme, civic association or technological development. Its function does not require commercial intent. Some coordinated efforts emerge diffusely rather than having a single identifiable initiator; emergent and directed organization are complementary pathways.
+
+**Alignment can follow construction rather than precede it.** Absence of prior agreement means that an initiator may construct conditions within its own legitimate capacity before securing participation; it does not authorize imposing commitments, costs or risks on others without consent or other valid authority. Imagined benefit is a prediction, not proof of actual benefit.
+
+Symbolic exteriorization can make a proposed configuration available beyond the initiating consciousness. Actual collective enactment requires appropriate hosts, resources and coordination; only sufficiently reproducible and instantiated patterns meet the separate symbolic-entity definition. A plan alone is not an implemented society.
+
+### IV. The managed temporal loop
+
+```text
+Available surplus / retained resources
+        -> saving, reserve formation and protection of maintenance
+        -> imagination and examination of future configurations
+        -> selection and directed investment
+        -> construction of enabling conditions
+        -> independent evaluation and possible participation by other Managers
+        -> enacted coordination / realized outcomes
+        -> assessment of returns, costs and distribution
+        -> upkeep, replenishment of reserves, reinvestment or redirection
+```
+
+Saving and investment bridge the time between recognizing a possibility and its realization. During this interval the initiating Manager must sustain its own continuity and the unfinished construction. The imagined outcome directs present activity without being a future event acting backwards in time. Expectations, plans and present commitments are the operative causes.
+
+The initiating Manager can construct conditions beneficial to others before others commit their own resources. If others recognize those conditions as advantageous, their participation can release new collective capability and help stabilize the construction. This is the prospective dimension of Accumulated Coherence: existing coherence is used to imagine and construct conditions for further coherence rather than relying solely on retrospective selection of successful interactions.
+
+### V. What constitutes a payoff?
+
+A payoff must be assessed against an explicit comparison trajectory, a relevant time horizon, the requirements of maintaining the new structure, and the distribution of costs and benefits. Increased visible output can conceal depletion of reserves, lost alternatives, externalized maintenance or deferred obligations (Delayed Gravity). A project can benefit its initiator while harming its surroundings, or provide collective benefits without an immediate private return.
+
+A realized return is not guaranteed by saving, intention, effort, participation or apparent coherence. Investment can fail, be premature or require correction. Reserves may be used for resilience or care without any requirement to grow; not all surplus should be invested. Protecting current stewardship requirements and preserving the ability to redirect are integral to management.
+
+**Working proposition:** Durable, deliberately generated surplus depends on the Manager's capacity to retain or protect resources, evaluate alternative future configurations, commit capacity toward selected enabling conditions, and examine and renew the conditions of realized return. The mechanism applies at individual and collective scales, with scale-specific resources, delays, constraints and maintenance costs.
+
+Research task: compare incidental versus directed generation, saved versus deployed capacity, predicted versus realized return, and individual versus collective payoff using existing surplus accounting and shared-substrate mechanisms before introducing new formal variables. No numerical investment rule or empirical validation is asserted.
+
+## 7. Scope and failure conditions
 
 The mechanism can also produce exclusion, asymmetric dependencies, appropriation, coercion and structurally maintained scarcity. Stabilization is not necessarily beneficial or consensual; a coherent structure may maintain itself at the expense of its participants or surrounding systems. The ability to decline an offer, exit, access alternatives or correct an agreement is unevenly distributed.
 
@@ -77,7 +144,7 @@ A person without currently offerable surplus remains a participant in society wi
 
 The formation of society must also accommodate inherited relationships, collective protection, kinship, shared norms, nonreciprocal transfers and imposed obligations. No claim is made that the exchange mechanism explains their origin exhaustively.
 
-## 7. Research implications
+## 8. Research implications
 
 - Examine self-assessment accuracy, counterpart evaluation and recognition separately, including how feedback changes each.
 - Test complementarity against absolute surplus as an explanation of interaction choices and joint outcomes.
@@ -86,8 +153,8 @@ The formation of society must also accommodate inherited relationships, collecti
 - Examine existing surplus simulation filters, valuation, dependencies and shared substrate before proposing new state variables. Assess whether cue interpretation, self-estimation and compatibility can be represented and tested using existing mechanisms.
 - Compare with relevant research on social exchange, reciprocity, division of labour, institutional emergence, common resources and evolutionary cooperation. No independent comparative literature review or empirical confirmation is claimed here.
 
-## 8. Condensed formulation
+## 9. Condensed formulation
 
-**Individual maintenance makes surplus possible. Bidirectional evaluation makes its alignment possible. Repeated alignment can become accumulated coherence. Maintained accumulated coherence becomes a societal enabling environment, which changes the operating conditions of individual Managers.**
+**Individual maintenance makes surplus possible. Saving preserves resources and future capacity. Conscious anticipation and directed investment can construct conditions for future surplus. Bidirectional evaluation makes alignment possible. Repeated alignment can become accumulated coherence. Maintained accumulated coherence becomes a societal enabling environment, which changes the operating conditions of individual Managers.**
 
 The foundational status records the author's theoretical decision; it does not convert the proposed mechanism into an empirically established universal law.
