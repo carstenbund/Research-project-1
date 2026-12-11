@@ -54,6 +54,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 - [W. Ross Ashby — Cybernetics and the Research Project 1 mapping](research/2026-12-06-ashby-cybernetics-research-mapping.md) — section-level mapping of constraint, variety, compression, learning, regulation, amplification and self-organization to the project concepts, with reading priorities and discriminating tests.
 
+- [Surplus Detection and Structured Movement — Manager Theory in Action](research/2026-12-11-surplus-detection-and-structured-movement.md) — environmental selection, non-threatening treatment as a candidate surplus signal, access versus perception, recursive concentration of capability, and discriminating research tests.
+
 ## Provenance and scope
 
 The initial digest and annotated discussion history were assembled from a ChatGPT research conversation held across **October 11–12, 2026**. Later notes cover subsequent conversations and linked research projects. These are research syntheses, **not independently validated theories**. The discussion history is an **annotated reconstruction**, **not a verbatim ChatGPT data export**, and distinguishes participant statements from reconstructed summaries.
