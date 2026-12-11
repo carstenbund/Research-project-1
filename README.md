@@ -2,6 +2,10 @@
 
 Research notes on **symbolic entities**, response profiles, social judgment, regulatory hierarchies, and underlying coherence.
 
+## Foundational principles
+
+- [The Operational Foundation of Society — Working Principle](research/society-operational-foundation-working-principle.md) — adopted 11 December 2026; bidirectional surplus evaluation, alignment, stabilization and recursive societal enablement. Foundational within the research framework, not independently validated.
+
 ## Documents
 
 - [Symbolic Entity — Working Definition](research/symbolic-entity-definition.md) — concise working definition, boundaries, transmission model, and developmental implications.
