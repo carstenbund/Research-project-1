@@ -26,29 +26,15 @@ The technological infrastructure of a society had changed the conditions of its 
 
 This was the starting point of the investigation, not merely an example illustrating a theoretical definition.
 
-### 2. Two competing explanations for historical development
+### 2. Official history and the original research observation
 
-You specifically wanted a second line of inquiry because the technological explanation alone was insufficient.
+**Carsten's correction — December 13, 2026 (direct quotation):**
 
-You introduced the idea that grace might have prevailed because it was able to inspire more participants.
+> What strikes me here how convoluted this becomes - the truth is that I did not have this idea - You introduced the idea that grace might have prevailed because it was able to inspire more participants. — this is the official history how it’s being told - and my comment was, that the ideas could no longer be contained
 
-This was a different mechanism altogether.
+The distinction is straightforward: the account of grace prevailing because it inspired more participants is the official historical account as described by Carsten. His research observation was that the ideas could no longer be contained.
 
-In the first hypothesis, symbolic entities gain an advantage through improved conditions of transmission. In the second, they gain an advantage through their ability to inspire, persuade or empower individuals.
-
-These two hypotheses were meant to be investigated independently.
-
-| Transmission advantage | Participation advantage |
-| --- | --- |
-| Availability of printing | Ability to inspire |
-| Reduced effectiveness of censorship | Attraction of new participants |
-| Accessibility of material | Empowerment of individuals |
-| Distribution infrastructure | Voluntary enactment |
-| Preservation of material | Active cultural development |
-
-This opens an important question about official history: to what extent do we attribute historical developments to the character of ideas when their success may also have depended on the conditions of their distribution?
-
-And conversely, to what extent do we underestimate the intrinsic ability of certain ideas to attract participants?
+The earlier model reconstruction incorrectly attributed the first explanation to Carsten and presented the two accounts as hypotheses he had developed. This attribution is withdrawn. The previous wording remains in the [earlier revision](https://github.com/carstenbund/Research-project-1/blob/df05455ed6b851baa1329e8fac875bfcaeee9af4/research/symbolic-entity-cultural-development.md).
 
 ### 3. The transformation of inherited wisdom
 
