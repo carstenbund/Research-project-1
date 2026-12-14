@@ -216,3 +216,102 @@ Die tatsächliche Fähigkeit, ihre Erkennung, ihre Entwicklung und ihre gesellsc
 - [ ] Abgrenzung von notwendiger Koordination, funktionaler Standardisierung und normativer Begrenzung offener Entwicklung operationalisieren.
 
 **Merksatz:** Mediokratie ist nicht die Existenz des Durchschnitts, sondern seine Erhebung zur Autorität.
+
+## 10. Idiocracy — künstlerische Überzeichnung und kulturelle Vermittlung
+
+**Ergänzung vom 14. Dezember 2026.** Der Autor führt Mike Judges Film *Idiocracy* (2006) als literarisch-filmische Weiterentwicklung des gesellschaftlichen Problems ein. Die entscheidende Funktion der Überzeichnung ist die Verbreitung des Themas, nicht die Bereitstellung einer wissenschaftlichen Erklärung.
+
+Die Wortformen sind zu unterscheiden: *Idiocracy* ist der Filmtitel; *Ideocracy* bzw. Ideokratie bezeichnet im allgemeinen Sprachgebrauch eine durch eine verbindliche Idee oder Ideologie bestimmte Herrschaftsordnung.
+
+| Gegenstand | Erkenntnisfunktion |
+| --- | --- |
+| Mediocrates | Untersuchung der Asymmetrie zwischen Erkennungsfähigkeit und Bewertungsmacht. |
+| Mediocracy | Philosophische und institutionelle Analyse der Erhebung des Durchschnitts zur Autorität. |
+| Idiocracy | Satirische Projektion, die gesellschaftlichen Kompetenzverlust sichtbar und kommunizierbar macht. |
+| Spanische Inquisition | Historischer Untersuchungsfall der Durchsetzung einer religiösen Orthodoxie und ihrer langfristigen Konsequenzen. |
+
+Der Autor betrachtet die Überzeichnung als Mittel der kulturellen Vermittlung. Dies knüpft an seine Überlegung vom selben Tag an, dass die Hauptaufgabe des Künstlers darin besteht, eine Perspektive zu zeigen. Ein Werk kann einen Vantage Point bereitstellen, eine komplexe Problemstellung in ein gemeinsam wiedererkennbares Referenzbild verdichten und damit deren Weitergabe erleichtern. Die Wirksamkeit dieser Vermittlung und die Richtigkeit einer im Werk angebotenen Ursachenerklärung sind getrennt zu untersuchen.
+
+Die demografische Erklärung in *Idiocracy* ist keine Voraussetzung des hier entwickelten Mechanismus. Eine Gesellschaft kann vorhandene Fähigkeiten kulturell und institutionell unterdrücken, ohne dass sich die genetische Zusammensetzung ihrer Bevölkerung verändert. Der Film ist ein fiktionales Gedankenexperiment, kein empirischer Beleg.
+
+## 11. Spanien — historische Schäden und unterbrochene Akkumulation
+
+Der Autor verweist auf die unmittelbar vorausgegangene Untersuchung Spaniens. Anders als bei der Satire liegt hier ein empirisch untersuchbarer historischer Fall vor.
+
+Drelichman, Vidal-Robert und Voth (2021), [The long-run effects of religious persecution: Evidence from the Spanish Inquisition](https://doi.org/10.1073/pnas.2022881118), PNAS 118(33), e2022881118, untersuchen auf Grundlage von mehr als 67.000 Inquisitionsverfahren die langfristigen Zusammenhänge zwischen der örtlichen Intensität der Verfolgung und gegenwärtigem wirtschaftlichem Wohlstand, Bildung und Vertrauen. Die Studie findet negative Zusammenhänge, die auch unter Berücksichtigung verschiedener historischer Ausgangsbedingungen bestehen bleiben. Die genaue kausale Zurechnung und die Übertragbarkeit auf andere Gesellschaften bleiben zu prüfen.
+
+Die Untersuchung der Buchproduktion ist bereits im Projekt angelegt: [Symbolic Entity — Cultural Development](symbolic-entity-cultural-development.md). Buringh und Van Zanden (2009), *Charting the “Rise of the West”: Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries*, Journal of Economic History 69(2), 409–445, [DOI](https://doi.org/10.1017/S0022050709000837), liefern vergleichende historische Schätzungen. Der Autor betont, dass Bücher nicht mit dem Ende ihrer Produktionsperiode verschwinden: Der erhaltene und zugängliche Bestand bildet eine Ausgangsbedingung der nächsten Generation. Unterschiedliche Produktionsraten können sich daher über die rekursive Nutzung früherer Ergebnisse verstärken.
+
+Zu unterscheiden sind direkte Verfolgungsschäden, Verlust und Abwanderung von Fähigkeiten, Einschränkung von Wissensaustausch, Zensur, Selbstzensur, Vertrauensverlust sowie nicht realisierte nachfolgende Entwicklung. Die Kosten umfassen möglicherweise nicht nur verlorene Bestände, sondern auch die entgangene Erzeugung und Weiterentwicklung kulturellen Vermögens. Diese kontrafaktische Größe ist nicht unmittelbar beobachtbar.
+
+Die Inquisition ist keine Mediokratie im engeren Sinne. Sie setzte eine religiös begründete Orthodoxie durch. Der gemeinsame Untersuchungsgegenstand ist die Einschränkung von Erkenntnis und Entwicklung durch einen verbindlichen Referenzrahmen. Die historischen Schäden sind eigenständig zu betrachten und nicht auf entgangenen Surplus zu reduzieren. Buchproduktionsunterschiede allein beweisen weder die Ursache noch die Höhe eines inquisitionsbedingten Schadens.
+
+Die genannten Studien sind aus der vorangegangenen Diskussion übernommen; die Originaldaten und die dort genannten Produktionszahlen werden in dieser Ergänzung nicht erneut geprüft oder reproduziert.
+
+## 12. Der Ausnahmefall technischer Delegation — verzögerter Verlust gesellschaftlicher Persistenz
+
+### I. Präzisierung des Autors
+
+Der Autor identifiziert in *Idiocracy* eine besondere Voraussetzung: Eine frühere Generation hat bereits technische Systeme konstruiert, die Überlebensaufgaben der Gesellschaft weitgehend selbstständig erfüllen, wenn auch nicht vollständig. Die gegenwärtige Gesellschaft kann daher noch existieren, obwohl ihr ein Teil der Kompetenzen fehlt, die zur ursprünglichen Konstruktion und Erhaltung dieser Systeme erforderlich waren.
+
+Der Autor verwendet hierfür die Analogie eines bereits von früheren Generationen erstellten AI-Systems. Dies ist eine funktionale Lesart der fiktionalen automatisierten Infrastruktur, keine Behauptung, dass im Film ein einziges umfassendes KI-System ausdrücklich als solches identifiziert wird.
+
+**Grundlegende Proposition:** Eine Gesellschaft, die ihre eigene notwendige Erhaltungs- und Reproduktionsgrundlage zerstört und keine gleichwertige Ersatzgrundlage erschließt, kann auf Dauer nicht fortbestehen.
+
+Die technische Delegation beseitigt diese Bedingung nicht. Sie verändert den zeitlichen Verlauf und die Verteilung der notwendigen Fähigkeiten über Menschen, technische Systeme und deren Träger.
+
+### II. Funktionale Entkopplung
+
+| Funktion | Möglicher Träger im Gedankenexperiment |
+| --- | --- |
+| Konstruktion und initiale Operationalisierung | Frühere Generationen |
+| Ausführung notwendiger Überlebensaufgaben | Automatisierte Infrastruktur |
+| Nutzung der bereitgestellten Leistungen | Gegenwärtige Generation |
+| Wartung, Reparatur und Korrektur | Verbliebene menschliche und technische Kompetenzen |
+| Regeneration der gesamten Erhaltungsgrundlage | Menschen, technische Systeme und externe Abhängigkeiten, soweit tatsächlich vorhanden |
+
+Eine Gesellschaft kann akkumulierte Kompetenz nutzen, ohne sie selbst in gleichem Umfang reproduzieren zu können. Sie kann insofern länger bestehen, als ihre gegenwärtig selbst bereitgestellten Fähigkeiten allein erlauben würden.
+
+Dabei sind vier funktionale Kapazitäten getrennt zu betrachten:
+
+1. Unmittelbare Selbsterhaltung.
+2. Nutzung vorhandener akkumulierten Leistungen und Vermögensbestände.
+3. Wartung, Reparatur, Korrektur und Ersatz der vorhandenen Systeme.
+4. Regeneration der Bedingungen, aus denen diese Systeme und Fähigkeiten entstehen.
+
+Die vierte Kapazität umfasst unter anderem die Erzeugung und Weitergabe von Wissen, die Entwicklung von Menschen, den Zugang zu Ressourcen und die Wiederherstellung technischer sowie institutioneller Voraussetzungen. Sie muss nicht zwingend vollständig in Menschen lokalisiert sein. Entscheidend ist, ob der gesamte relevante Verbund die notwendigen Funktionen zuverlässig reproduzieren kann. Eine tatsächlich selbstregenerierende technische Infrastruktur wäre ein gesonderter Grenzfall, nicht bereits durch Automatisierung gegeben.
+
+### III. Delayed Gravity — der Bestand verdeckt den Verlust der Fähigkeit
+
+Die Verknüpfung mit [Persistence, Surplus and Responsibility](2026-10-25-persistence-surplus-responsibility-bridge.md) und [Accumulated Coherence](scaling-and-accumulated-coherence-working-definition.md) besteht darin, dass früher geleistete Arbeit und externalisierte Kompetenz späteren Generationen Handlungsmöglichkeiten eröffnen und notwendige Arbeit abnehmen können.
+
+Konzeptioneller Verlauf:
+
+- Eine Generation konstruiert und delegiert Überlebensfunktionen an technische Systeme.
+- Spätere Generationen nutzen die weiterhin verfügbaren Leistungen.
+- Gesellschaftliche Selektionsmechanismen können die Erkennung und Entwicklung der zur Erneuerung erforderlichen Fähigkeiten beeinträchtigen.
+- Die technische Infrastruktur kompensiert den Kompetenzverlust zeitweilig. Der Verlust kann dadurch als Problem unsichtbar bleiben.
+- Sobald notwendige Wartung, Ressourcenversorgung, Korrektur oder Regeneration nicht mehr gewährleistet sind, sinkt die tatsächliche Überlebensfähigkeit.
+
+Dies ist eine Anwendung des bestehenden Delayed-Gravity-Gedankens: Die Konsequenzen des Abbaus einer tragenden Voraussetzung können erst zeitversetzt sichtbar werden. Ein bestimmter Verlauf, eine feste Verzögerungsdauer oder ein zwangsläufiger Zusammenbruch sind damit nicht empirisch nachgewiesen. Redundanz, neue Fähigkeiten, externe Unterstützung und erfolgreiche technische Selbstregeneration können den Verlauf verändern.
+
+### IV. Mediocracy und gesellschaftliche Selbstzerstörung
+
+Die ursprüngliche Frage nach der Legitimation des Referenzweges erhält eine funktionale Dimension. Wenn eine Gesellschaft durch ihre Bewertungskriterien gerade jene Fähigkeiten systematisch an ihrer Entwicklung hindert, die sie für ihre eigene Persistenz und Regeneration benötigt, kann die Stabilisierung ihrer gegenwärtigen Normen die Stabilität ihrer langfristigen Existenz untergraben.
+
+Dieser Zusammenhang ist nicht von einer moralischen Rangordnung menschlicher Begabungen abhängig. Er betrifft die Bedingungen der Fortexistenz und die Fähigkeit einer Gesellschaft, ihre eigenen notwendigen Funktionen zu erhalten. Welche besonderen Fähigkeiten dafür notwendig sind, wie sie erkannt und entwickelt werden und ob sie ersetzbar sind, bleibt eine empirische Frage. Nichtkonformität allein beweist weder Begabung noch funktionalen Nutzen.
+
+Die beiden Fälle unterscheiden sich: Spanien ermöglicht eine historische Untersuchung langfristiger Schäden durch Verfolgung und erzwungene Orthodoxie; *Idiocracy* stellt fiktional den Sonderfall einer Gesellschaft dar, deren Überleben durch ererbte technische Infrastruktur zeitweise vom Erhalt ihrer eigenen Kompetenzen entkoppelt ist.
+
+### V. Forschungsaufträge — AI und regenerative Kapazität
+
+- [ ] Historische Evidenz aus Spanien und den Mechanismus der kumulativen Wissensproduktion mit den bestehenden Kulturforschungsnotizen abgleichen; kausale und kontrafaktische Aussagen getrennt halten.
+- [ ] Bestand, laufende Leistung, Nutzungskompetenz, Wartungskompetenz und regenerative Kapazität getrennt operationalisieren.
+- [ ] Für automatisierte Systeme die tatsächlichen Abhängigkeiten von Energie, Material, Ersatzteilen, Wissen, menschlicher Intervention und externen Diensten erfassen.
+- [ ] Vergleichsfälle unterscheiden: Automatisierung mit erhaltener menschlicher und institutioneller Kompetenz; Automatisierung bei Kompetenzverlust; tatsächlich regenerative technische Delegation.
+- [ ] Ermitteln, wann gesellschaftliche Selektions- und Normierungsmechanismen notwendige Fähigkeiten beeinträchtigen und wann sie zuverlässige Kooperation ermöglichen.
+- [ ] Untersuchen, welche Signale einen Verlust der regenerativen Grundlage anzeigen, bevor die unmittelbare Leistung ausfällt.
+
+**Merksatz:** Automatisierung kann gesellschaftliche Kompetenz erweitern, aber auch deren Verlust lange verdecken. Eine Gesellschaft kann von der operationalisierten Intelligenz früherer Generationen leben; ihr Fortbestand hängt jedoch weiterhin von der tatsächlichen Erhaltung und Regeneration ihrer notwendigen Grundlagen ab.
+
+Die Ergänzung dokumentiert die Interpretation des Autors und die anschließende konzeptionelle Diskussion. Sie führt keine neuen Modellparameter ein und verändert keine bestehenden Grunddefinitionen. Der Film wurde für diesen Write-back nicht erneut gesichtet; historische Literatur und Filmszenen bleiben Gegenstand der jeweils ausgewiesenen Prüfung.
