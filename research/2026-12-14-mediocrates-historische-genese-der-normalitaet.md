@@ -177,7 +177,9 @@ Die Nähe zum bisherigen Forschungsansatz liegt insbesondere darin, dass der Dur
 
 Die Verlagsangaben und öffentlich sichtbaren Interviewpassagen wurden beim ergänzenden Write-back eingesehen. Das vollständige Buch wurde nicht ausgewertet. Die in der Unterhaltung erwähnte historische Einordnung aus einem Interview von 2023 bleibt ein nicht erneut verifizierter Recherchehinweis; sie wird hier nicht als gesicherte Quelle behandelt.
 
-### III. Rekursive Selbstreproduktion — eigenständige Forschungshypothese
+### III. Rekursive Selbstreproduktion — Vorschlag des KI-Assistenten (ChatGPT)
+
+**Provenienz:** Der gesamte folgende Unterabschnitt, einschließlich des Selektionsmechanismus, der fünf Schritte, des Ablaufmodells und der anschließenden Interpretation, ist ein eigenständiger Zusatz des KI-Assistenten (ChatGPT). Er stammt nicht von Carsten Bund und ist weder als dessen Forschungshypothese noch als von ihm bestätigter Bestandteil der Manager Theory oder der Accumulated Coherence zu verstehen. Er bleibt als gesonderter Diskussionsvorschlag dokumentiert.
 
 Die Verbindung zur Manager Theory und Accumulated Coherence eröffnet einen möglichen Selektionsmechanismus:
 
