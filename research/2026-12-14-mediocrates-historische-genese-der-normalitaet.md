@@ -40,11 +40,11 @@ Diese Linien können gleichzeitig wirken und einander verstärken. Eine statisti
 
 ## 3. 1933–1945 — Normierung bis in die gesellschaftliche Mikrostruktur
 
-Der Autor hebt diesen historischen Zusammenhang ausdrücklich als außerordentlich wichtig hervor. Die Untersuchung soll nicht auf die Verbrechen als Endzustand beschränkt bleiben, sondern die Legitimation, die kleinteilige Durchsetzung und die gesellschaftliche Beteiligung an der Herstellung eines verbindlichen Menschenbildes einschließen.
+Die zuvor beschriebenen historischen Entwicklungen werfen die Frage auf, wie ein gesellschaftlicher Referenzweg praktische Verbindlichkeit erlangt. Deutschland zwischen 1933 und 1945 bietet einen historischen Untersuchungsfall, in dem staatliche und gesellschaftliche Instanzen die Konformität mit einem ideologisch definierten Menschenbild bis in die einzelnen Lebensbereiche hinein durchsetzten. Der Autor hebt diese Mikrostruktur als besonders relevant hervor: Untersucht werden sollen die Herkunft und Legitimation der Bewertungsmaßstäbe, ihre institutionelle Verankerung, die Beteiligung einzelner Menschen an ihrer Durchsetzung und die Konsequenzen für individuelle Handlungs- und Entwicklungsmöglichkeiten.
 
 Unter dem Nationalsozialismus verbanden sich rassistische, antisemitische und autoritäre Ideologie, staatliche Gewalt, medizinische Klassifikation, Verwaltung, Erziehung und gesellschaftliche Kontrolle. Die Gleichschaltung von Organisationen und die Beteiligung von Akteuren im Alltag sind als unterschiedliche Durchsetzungsmechanismen zu untersuchen. Block- und Zellenwarte, institutionelle Selbstgleichschaltung, Schule, Familie, Beruf und Kultur sind konkrete Recherchefelder. Dabei müssen unterschiedliche Formen von Teilnahme, Zwang, Zustimmung und Widerstand auseinandergehalten werden.
 
-Das Gesetz zur Verhütung erbkranken Nachwuchses vom 14. Juli 1933 machte die Zwangssterilisation von Menschen mit bestimmten zugeschriebenen erblichen Eigenschaften zur staatlich angeordneten Praxis. Die historische Verbindung von Klassifikation und Verfügungsgewalt über Menschen ist hier unmittelbar dokumentiert. Die spezifische nationalsozialistische Verfolgungs- und Vernichtungspolitik darf nicht zu einem allgemeinen Problem der Produktivität oder des Surplus verkürzt werden.
+Das Gesetz zur Verhütung erbkranken Nachwuchses vom 14. Juli 1933 machte die Zwangssterilisation von Menschen mit bestimmten zugeschriebenen erblichen Eigenschaften zur staatlich angeordneten Praxis. Die historische Verbindung von Klassifikation und Verfügungsgewalt über Menschen ist hier unmittelbar dokumentiert. Hier lassen sich Referenzmaßstab, Klassifikationsverfahren, institutionelle Entscheidungsmacht und körperlicher Eingriff als unterscheidbare Elemente einer Durchsetzungskette untersuchen. Die rassistische und antisemitische Verfolgung, die nationalsozialistischen Krankenmorde und der Holocaust bilden weitere historisch spezifische Gegenstände; sie werden in dieser Notiz nicht im Einzelnen untersucht. Der vorliegende Forschungszweig konzentriert sich auf die Mechanismen der Normsetzung und ihre Auswirkungen auf die Entwicklungsbedingungen von Menschen und Gesellschaften.
 
 Quellen:
 - US Holocaust Memorial Museum, [Forced Sterilization: A Form of Nazi Persecution](https://encyclopedia.ushmm.org/content/en/article/forced-sterilization-a-form-of-nazi-persecution).
@@ -57,7 +57,7 @@ Das [Grundgesetz, Art. 2 Abs. 1](https://www.gesetze-im-internet.de/gg/art_2.htm
 
 Der Wandel politischer und rechtlicher Strukturen bedeutet nicht notwendig, dass kulturell überlieferte Lebensmodelle gleichzeitig verschwinden. Ein konkretes Vergleichsfeld ist das westdeutsche Ehe- und Familienrecht: Die 1976 beschlossene, am 1. Juli 1977 in Kraft getretene Reform beseitigte die gesetzlich vorgegebene feste Rollenverteilung. Siehe [bpb: 1976 – Bundestag reformiert das Ehe- und Familienrecht](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/576893/1976-bundestag-reformiert-das-ehe-und-familienrecht/).
 
-**Methodische Grenze:** Die heutige Neurodivergenz-Debatte wird nicht mit NS-Verfolgung gleichgesetzt. Eine konkrete historische Kontinuität muss durch Quellen und Übertragungsmechanismen nachgewiesen werden; strukturelle Ähnlichkeit allein genügt nicht. Der historische Fall begründet die Dringlichkeit der Prüfung von Normsetzungsbefugnissen, nicht eine Schuldzuweisung an heutige Autoren.
+**Vergleichsmethode:** Wie bei anderen historischen Fällen des Projekts werden die Entstehungsbedingungen, Referenzmaßstäbe, Durchsetzungsmechanismen und beobachtbaren Konsequenzen zunächst innerhalb ihres jeweiligen historischen Kontextes rekonstruiert. Strukturelle Ähnlichkeit, tatsächliche kulturelle Transmission und kausale Kontinuität sind getrennte Untersuchungsebenen. Ob und welche Mechanismen aus dieser Zeit in späteren gesellschaftlichen Bewertungspraktiken fortbestehen, bleibt eine anhand von Quellen zu untersuchende Frage.
 
 ## 4. Historische Amnesie und zeitgenössischer Journalismus
 
@@ -122,7 +122,7 @@ Eine stabile Ordnung kann zukünftige Entwicklung ermöglichen oder blockieren. 
 ## 8. Forschungsaufträge und Grenzen
 
 - [ ] Historische Genealogie der Referenzwege anhand der Primärtexte und Literatur aus Abschnitt 2 rekonstruieren; geografische, soziale und zeitliche Unterschiede erfassen.
-- [ ] NS-Mikrostrukturen, Selbstgleichschaltung und alltägliche Beteiligung anhand historischer Quellen untersuchen; die spezifische Ideologie und Verfolgung nicht abstrahieren oder relativieren.
+- [ ] NS-Mikrostrukturen, Selbstgleichschaltung und alltägliche Beteiligung anhand historischer Quellen untersuchen; Referenzmaßstäbe, Legitimation, Durchsetzungsinstanzen, Handlungsbeschränkungen und dokumentierte Folgen im jeweiligen historischen Kontext erfassen.
 - [ ] Rechtsentwicklung und kulturelle Transmission nach 1945 getrennt verfolgen; konkrete Kontinuitäten, Brüche und alternative Erklärungen dokumentieren.
 - [ ] Volltexte der Medienbeiträge und ein transparent abgegrenztes Reaktionskorpus beschaffen; Aussagen der Autoren, Zitate, Kommentare und eigene Interpretationen trennen.
 - [ ] Prüfen, ob die historische Amnesie-Hypothese im Material tatsächlich belegt ist; Gegenbeispiele und historisch reflektierte Beiträge erfassen.
@@ -244,7 +244,7 @@ Die Untersuchung der Buchproduktion ist bereits im Projekt angelegt: [Symbolic E
 
 Zu unterscheiden sind direkte Verfolgungsschäden, Verlust und Abwanderung von Fähigkeiten, Einschränkung von Wissensaustausch, Zensur, Selbstzensur, Vertrauensverlust sowie nicht realisierte nachfolgende Entwicklung. Die Kosten umfassen möglicherweise nicht nur verlorene Bestände, sondern auch die entgangene Erzeugung und Weiterentwicklung kulturellen Vermögens. Diese kontrafaktische Größe ist nicht unmittelbar beobachtbar.
 
-Die Inquisition ist keine Mediokratie im engeren Sinne. Sie setzte eine religiös begründete Orthodoxie durch. Der gemeinsame Untersuchungsgegenstand ist die Einschränkung von Erkenntnis und Entwicklung durch einen verbindlichen Referenzrahmen. Die historischen Schäden sind eigenständig zu betrachten und nicht auf entgangenen Surplus zu reduzieren. Buchproduktionsunterschiede allein beweisen weder die Ursache noch die Höhe eines inquisitionsbedingten Schadens.
+Die Inquisition ist keine Mediokratie im engeren Sinne. Sie setzte eine religiös begründete Orthodoxie durch. Der gemeinsame Untersuchungsgegenstand ist die Einschränkung von Erkenntnis und Entwicklung durch einen verbindlichen Referenzrahmen. Direkte Schäden und entgangene Entwicklungsmöglichkeiten sind getrennte Untersuchungsgrößen. Buchproduktionsunterschiede allein beweisen weder die Ursache noch die Höhe eines inquisitionsbedingten Schadens.
 
 Die genannten Studien sind aus der vorangegangenen Diskussion übernommen; die Originaldaten und die dort genannten Produktionszahlen werden in dieser Ergänzung nicht erneut geprüft oder reproduziert.
 
