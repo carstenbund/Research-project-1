@@ -64,6 +64,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 - [Personal Surplus Trade and Interpersonal Dependencies — Manager Theory in Everyday Life](research/2026-12-11-personal-surplus-trade-and-interpersonal-dependencies.md) — formation and maintenance of everyday dependencies, developmental differences in surplus detection and generation, transparency, inherited evaluators, restricted negotiation and operational pressures as a psychological research direction.
 
+- [Mediocrates — Die historische Genese des gesellschaftlichen Referenzweges](research/2026-12-14-mediocrates-historische-genese-der-normalitaet.md) — historisch vorgelagerte Legitimation von Normalität, NS-Mikrostrukturen, kulturelle Persistenz, historische Amnesie, Erkennungsgrenzen und Kosten der Konformität; deutschsprachige Forschungsnotiz und offene Prüfaufträge.
+
 ## Provenance and scope
 
 The initial digest and annotated discussion history were assembled from a ChatGPT research conversation held across **October 11–12, 2026**. Later notes cover subsequent conversations and linked research projects. These are research syntheses, **not independently validated theories**. The discussion history is an **annotated reconstruction**, **not a verbatim ChatGPT data export**, and distinguishes participant statements from reconstructed summaries.
