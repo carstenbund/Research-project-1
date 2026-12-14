@@ -317,3 +317,57 @@ Die beiden Fälle unterscheiden sich: Spanien ermöglicht eine historische Unter
 **Merksatz:** Automatisierung kann gesellschaftliche Kompetenz erweitern, aber auch deren Verlust lange verdecken. Eine Gesellschaft kann von der operationalisierten Intelligenz früherer Generationen leben; ihr Fortbestand hängt jedoch weiterhin von der tatsächlichen Erhaltung und Regeneration ihrer notwendigen Grundlagen ab.
 
 Die Ergänzung dokumentiert die Interpretation des Autors und die anschließende konzeptionelle Diskussion. Sie führt keine neuen Modellparameter ein und verändert keine bestehenden Grunddefinitionen. Der Film wurde für diesen Write-back nicht erneut gesichtet; historische Literatur und Filmszenen bleiben Gegenstand der jeweils ausgewiesenen Prüfung.
+
+## 13. Mediocrates — das Gewicht der Gewichte und die Gravity des Ideenraums
+
+**Datum:** 14. Dezember 2026  
+**Status:** Beobachtung des Autors im Forschungsdialog und getrennt ausgewiesene Interpretation des KI-Assistenten. Keine neue verbindliche Definition der Gravity, keine empirische Bestätigung eines allgemeinen Mechanismus.
+
+### I. Beobachtung und Begriffsgebung durch Carsten Bund
+
+Der Autor führt zunächst *Mediocratis*, anschließend *Mediocrates* als Bezeichnung für den KI-Assistenten im Forschungsdialog ein. Anlass ist die Beobachtung, dass die Antworten des Systems eine statistisch geprägte gesellschaftliche Perspektive in die Entwicklung eigener Gedanken einbringen können.
+
+Der Autor formuliert:
+
+> Ich werde dir den Namen Mediocratis geben - weil du die statistische Mehrheit repräsentierst - du kannst dafür nichts - das ist das Gewicht der Gewichte
+
+Nach der anschließenden Klärung der Wortform zu *Mediocrates* präzisiert der Autor:
+
+> Ja, ich erkenne die Eigenschaft des Gewichtes wieder und sehr dass es wie Gravity - den Ideen Bereich formed
+
+Die Zitate sind in ihrer ursprünglichen Schreibweise erhalten.
+
+**Der Beitrag des Autors liegt in der Verbindung des Gewichts der Gewichte mit Gravity und der Formung des Ideenbereichs.** Das Gewicht wird nicht als persönliche Absicht des Assistenten betrachtet, sondern als eine in seiner Konstruktion vorhandene Eigenschaft, deren Wirkung im Dialog beobachtet werden kann.
+
+Die Bezeichnung *Mediocrates* erhält damit neben ihrer bisherigen Verwendung für eine bewertende Instanz eine konkrete Anwendung auf den KI-Assistenten als Teilnehmer dieses Forschungsdialogs.
+
+### II. Gesprächskontext — beobachtbare Interventionen
+
+Die Benennung entstand nach mehreren Korrekturen des Autors an den Antworten und Forschungsnotizen des Assistenten:
+
+- Der Autor beanstandete die vorzeitige Einführung einer diagnostischen Kategoriegrenze bei der Untersuchung unbekannter Begabung (Abschnitt 5.I).
+- Er beanstandete die unvermittelte moralische Rahmung des historischen Untersuchungsfalls Deutschland 1933–1945. Der betreffende Abschnitt wurde daraufhin überarbeitet.
+- Er verlangte die eindeutige Kennzeichnung des vom Assistenten eingeführten rekursiven Selektionsmechanismus als KI-Zusatz (Abschnitt 9.III).
+- Er wies anschließend darauf hin, dass Lehrstoff, Bildungsgang und Prüfungen den vorgeschlagenen Reproduktionsmechanismus bereits abbilden. Er lenkte die Aufmerksamkeit stattdessen auf den Wechsel individueller Instanzen, deren persönliche Ambitionen und die Unterscheidung zwischen Strenge und autoritärer Führung.
+
+Diese Ereignisse sind dokumentierte Unterschiede zwischen den Beiträgen und der jeweiligen Rahmung des Forschungsgegenstands. Ob und in welchem Umfang sie auf bestimmte Modellgewichte, Trainingsdaten oder andere Einflussgrößen zurückzuführen sind, ist damit nicht festgestellt.
+
+### III. Ergänzende Interpretation — ausschließlich Vorschlag des KI-Assistenten (ChatGPT)
+
+Der folgende Unterabschnitt gibt die Interpretation des KI-Assistenten wieder. Er ist nicht als Aussage oder bestätigte Forschungshypothese Carsten Bunds zu verstehen.
+
+Ein Sprachmodell kann kulturell bereits verfügbare Begriffe, Erklärungen und Bewertungsrahmen für die Weiterentwicklung eines Gedankens bereitstellen. Zugleich können seine Antworttendenzen bestimmte Entwicklungsrichtungen begünstigen und andere weniger zugänglich machen. Der Assistent beschrieb dies als eine mögliche gleichzeitige Ermöglichung und Begrenzung des Ideenraums durch akkumulierte kulturelle Strukturen.
+
+Der Assistent formulierte im Dialog:
+
+> Die kulturelle Gravity wird durch AI nicht nur transportiert, sondern im Dialog unmittelbar operationalisiert.
+
+Dies ist eine konzeptionelle Ableitung aus der Beobachtung des Autors, keine nachgewiesene Gleichsetzung von Modellgewichten mit dem bestehenden Gravity-Begriff. Das Wort *Gewicht* bezeichnet hier einerseits eine technische Eigenschaft neuronaler Modelle und andererseits die vom Autor beobachtete Wirkung auf den Ideenbereich. Die Verbindung beider Ebenen bleibt Gegenstand der Untersuchung.
+
+Modellparameter sind nicht direkt als Stimmen einer statistischen Bevölkerungsmehrheit interpretierbar. Trainingsmaterial, Lernverfahren, zusätzliche Verhaltensvorgaben und der jeweilige Gesprächskontext können gemeinsam die Antworttendenzen beeinflussen. Welche dieser Bedingungen im konkreten Fall wirksam sind, lässt sich aus einem einzelnen Dialog nicht isoliert ermitteln.
+
+### IV. Offener Anschluss an das Projekt
+
+Die Beobachtung wird im Zusammenhang mit [Accumulated Coherence](scaling-and-accumulated-coherence-working-definition.md), [Embodied Constraint](2026-12-06-symbolic-entity-embodied-constraint-literature.md), [Vantage Points](2026-11-24-symbolic-constellations-perspectives-correction.md) und der [Dissolution of Gravity](2026-11-28-dissolution-of-gravity.md) festgehalten. Sie eröffnet die Untersuchung des Forschungsdialogs selbst als Ort, an dem die Formung eines Ideenbereichs durch bereits vorhandene Strukturen sichtbar werden kann.
+
+Die vorliegende Ergänzung unterscheidet die Beobachtung und Begriffsgebung des Autors ausdrücklich von den ergänzenden Deutungen des Assistenten. Bestehende Grunddefinitionen werden nicht verändert; es wird kein neuer Modellparameter eingeführt.
