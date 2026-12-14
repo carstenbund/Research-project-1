@@ -133,3 +133,86 @@ Eine stabile Ordnung kann zukünftige Entwicklung ermöglichen oder blockieren. 
 **Abschließender Arbeitsgrundsatz:** Die historische Aufarbeitung gesellschaftlicher Normierung bleibt für dieses Forschungsprogramm unvollständig, wenn sie deren Folgen behandelt, nicht aber auch deren Legitimation und Funktionsweise untersucht. Die statistische Dominanz eines Verhaltens allein legitimiert seine Durchsetzung nicht. Ein Referenzmodell muss selbst Gegenstand der Prüfung sein, bevor es zur Bewertung des noch Unbekannten eingesetzt wird.
 
 Die Literaturhinweise zu Grue/Heiberg, Kohli, USHMM und bpb wurden beim Write-back anhand von Abstracts, bibliografischen Nachweisen bzw. öffentlich zugänglichen Artikeln überprüft. Andere Werke bleiben Leseaufträge. Die Notiz dokumentiert die Diskussion und formuliert Forschungsrichtungen; sie verändert keine bestehenden Grunddefinitionen und behauptet keine empirisch bestätigte Kausaltheorie.
+
+## 9. Mediocracy — verwandte gesellschaftliche Selektionsordnung
+
+**Ergänzung vom 14. Dezember 2026:** Auf Wunsch des Autors wird die bereits etablierte Begriffsfamilie *Mediocracy / Mediokratie / médiocratie* als eigener Vergleichszweig aufgenommen. Die ursprüngliche Mediocrates-Untersuchung bleibt bestehen.
+
+### I. Begriffsgeschichte und Abgrenzung
+
+Das englische *mediocracy* verbindet *mediocre* (über lateinisch *mediocris*, in der Mitte befindlich) mit *-cracy* (Herrschaft, von griechisch *kratos*). [Dictionary.com](https://www.dictionary.com/browse/mediocracy) nennt als frühesten bekannten Beleg eine Whig-Resolution von 1845 gegen die Regierung James K. Polks. [Wordsmith](https://www.wordsmith.org/words/mediocracy.html) nennt ebenfalls 1845. Der historische Primärbeleg und mögliche ältere Belege bleiben zu prüfen.
+
+Die traditionelle Wortbedeutung beschreibt die Herrschaft als mittelmäßig beurteilter Personen. Der für dieses Projekt entscheidende Perspektivwechsel liegt dagegen in der Herrschaft **des Durchschnitts als normativer Autorität**, unabhängig von den individuellen Fähigkeiten der Machthaber.
+
+| Begriff | Untersuchungsgegenstand |
+| --- | --- |
+| Mediocrates | Gegenfigur zu Sokrates; epistemische Asymmetrie zwischen dem Erkennen von Fähigkeiten und der Macht, deren Entfaltung zu bewerten oder zu beschränken (Abschnitt 5). |
+| Mediocracy / Mediokratie | Gesellschaftliche oder institutionelle Selektionsordnung, die Kompatibilität mit einem normativen Durchschnitt belohnt und nicht kompatible Möglichkeiten benachteiligen kann. |
+| Durchschnitt | Deskriptive statistische Größe; weder eine Herrschaftsform noch ein Beweis funktionaler Überlegenheit. |
+
+Die beiden ersten Begriffe sind hier komplementär. Mediocrates beschreibt eine Konstellation beziehungsweise einen Mechanismus der Bewertung; Mediocracy dessen mögliche Verstetigung auf gesellschaftlicher Ebene. Mediokratie ist nicht notwendig eine formale Staatsform. Mediokratische Mechanismen können in demokratischen, bürokratischen, technokratischen, meritokratischen oder privatwirtschaftlichen Strukturen auftreten; die Kategorien sind keine gegenseitig ausschließenden Regierungstypen. Eine an Leistung orientierte Ordnung kann beispielsweise in ihrer Definition von Leistung bereits einen engen Referenzrahmen reproduzieren.
+
+### II. Alain Deneault — La médiocratie (2015)
+
+Der kanadische Philosoph Alain Deneault bietet eine außergewöhnlich nahe, unabhängig entwickelte Vergleichsposition. Sein Buch erschien am 8. Oktober 2015 bei Lux Éditeur (224 Seiten laut Verlagsangabe).
+
+Im Interview mit Rafal Naczyk (*Alter Échos*, 22. April 2016) formuliert er:
+
+> La médiocratie, c’est donc le stade moyen hissé au rang d’autorité.
+
+Eigene Übersetzung: Mediokratie ist der zum Rang einer Autorität erhobene Durchschnitt.
+
+Deneault unterscheidet Mittelmäßigkeit von Inkompetenz. Seine Kritik richtet sich gegen Organisationsformen, die auch kompetente Menschen auf standardisierte Leistungen festlegen. Er verbindet die Entwicklung mit industrieller Arbeitsteilung, Austauschbarkeit, Managementverfahren und vorgegebenen Denk- und Handlungsmustern. Diese Deutung ist als Position Deneaults zu dokumentieren, nicht als bereits nachgewiesene allgemeine historische Kausalität.
+
+Die Nähe zum bisherigen Forschungsansatz liegt insbesondere darin, dass der Durchschnitt nicht als deskriptive Größe, sondern als durchgesetzte Norm untersucht wird. Die bisherige Untersuchung des gesellschaftlichen Referenzweges ist daher mit Deneault zu vergleichen, ohne sie nachträglich aus seiner Theorie abzuleiten.
+
+**Quellen und Lesereihenfolge:**
+
+1. Alain Deneault, *La médiocratie* (2015), [Verlagsangaben](https://luxediteur.com/foreignrights/alain-deneault/).
+2. Rafal Naczyk, [Alain Deneault : « Les médiocres ont pris le pouvoir »](https://www.alterechos.be/alain-deneault-les-mediocres-ont-pris-le-pouvoir/), Alter Échos, 22. April 2016; [Verlagsauszug](https://luxediteur.com/3636-2/).
+3. Elsa Vigoureux, [Management, politique : « Nous sommes poussés à la médiocrité »](https://luxediteur.com/3481-2/), Le Nouvel Observateur, 13. März 2016; öffentlich zugänglicher Verlagsauszug.
+4. Fabien Trécourt, [Les médiocres ont pris le pouvoir](https://luxediteur.com/mediocres-ont-pris-pouvoir-2/), Capital, 26. August 2016; Verlagsauszug.
+5. [Interview with Alain Deneault — In medio (not always) stat virtus](https://www.oclarim.com.mo/en/2019/05/17/interview-with-alain-deneault-in-medio-not-always-stat-virtus/), O Clarim, 17. Mai 2019; englischsprachiger Zugang.
+6. [Pourquoi les médiocres ont pris le pouvoir](https://luxediteur.com/pourquoi-les-mediocres-ont-pris-le-pouvoir/), Verlagsauszug eines weiteren Interviews.
+
+Die Verlagsangaben und öffentlich sichtbaren Interviewpassagen wurden beim ergänzenden Write-back eingesehen. Das vollständige Buch wurde nicht ausgewertet. Die in der Unterhaltung erwähnte historische Einordnung aus einem Interview von 2023 bleibt ein nicht erneut verifizierter Recherchehinweis; sie wird hier nicht als gesicherte Quelle behandelt.
+
+### III. Rekursive Selbstreproduktion — eigenständige Forschungshypothese
+
+Die Verbindung zur Manager Theory und Accumulated Coherence eröffnet einen möglichen Selektionsmechanismus:
+
+1. Ein bestehender Referenzrahmen legt Kriterien für Zugang, Anerkennung und Erfolg fest.
+2. Individuen, die diese Kriterien erfüllen, erhalten bevorzugt Zugang zu bestimmten Rollen.
+3. Ein Teil der ausgewählten Individuen übernimmt selbst Evaluations- und Entscheidungsbefugnisse.
+4. Die Evaluatoren wenden die bereits etablierten Kriterien erneut an.
+5. Die wiederholte Selektion stabilisiert die Kriterien und die mit ihnen kompatiblen Verhaltensweisen.
+
+Bestehender Referenzwert → Kompatibilitätsselektion → Entscheidungsmacht → erneute Evaluation → Stabilisierung des Referenzwertes.
+
+Ein solcher Prozess benötigt nicht notwendig eine zentrale Absicht, Mittelmäßigkeit zu erzwingen. Er kann durch rekursive Anwendung vorhandener Kriterien entstehen. Ob eine bestimmte Institution tatsächlich so funktioniert, muss anhand ihrer Auswahlentscheidungen und deren Folgen untersucht werden. Standardisierung kann ebenfalls Kooperation ermöglichen; entscheidend ist, ob der Referenzrahmen funktional begrenzt, korrigierbar und offen für nicht antizipierte Fähigkeiten bleibt.
+
+### IV. Surplus und die Erkennung unbekannter Fähigkeiten
+
+Der eigenständige Schwerpunkt des Projekts liegt auf der Frage, welche Fähigkeiten ein Evaluator überhaupt erkennen kann und welche Kapazitäten durch die Durchsetzung des Referenzrahmens nicht entwickelt oder verfügbar werden.
+
+| Kandidatenmechanismus | Mögliche Wirkung |
+| --- | --- |
+| Normative Selektion | Noch unbekannte Fähigkeiten bleiben unerkannt oder ohne Zugang. |
+| Anpassungsanforderungen | Kapazität wird für Konformität gebunden. |
+| Sanktionierung | Entwicklungsmöglichkeiten werden reduziert. |
+| Standardisierung | Nicht vorgesehene Lösungswege werden ausgeschlossen. |
+| Rekursive Reproduktion | Begrenzte Bewertungskriterien werden institutionell und kulturell übertragen. |
+
+**Arbeitsproposition:** Mediokratische Selektionsmechanismen können die Reproduktion einer bestehenden Ordnung gegenüber der Entdeckung neuer Fähigkeiten bevorzugen. Das Ausmaß, die Bedingungen und der mögliche Verlust von Surplus sind offen.
+
+Die tatsächliche Fähigkeit, ihre Erkennung, ihre Entwicklung und ihre gesellschaftliche Nutzung bleiben getrennte Untersuchungsebenen. Die bestehenden Definitionen des Surplus, der symbolischen Entität und der Accumulated Coherence werden nicht geändert. Deneaults Kritik ist eine wichtige Vergleichsposition, keine empirische Bestätigung der projektspezifischen Hypothesen.
+
+### V. Weitere Forschungsaufträge
+
+- [ ] Deneaults Buch vollständig lesen und Argumente mit Seitenangaben auf Mediocrates, Referenzweg, Surplus und Accumulated Coherence abbilden.
+- [ ] Begriffsgeschichte seit 1845 anhand zeitgenössischer Quellen untersuchen; traditionelle Herrschaftsbedeutung von späterer Organisationskritik trennen.
+- [ ] Die in Abschnitt 2 aufgeführten historischen Linien mit Deneaults Industrialisierungs- und Managementkritik vergleichen, ohne eine direkte historische Kontinuität vorauszusetzen.
+- [ ] Rekursive Selektion anhand dokumentierter Fälle untersuchen: Kriterien, Vergabe von Entscheidungsmacht, Revisionsmöglichkeiten, anerkannte und nicht erkannte Fähigkeiten; Gegenbeispiele und alternative Erklärungen einbeziehen.
+- [ ] Abgrenzung von notwendiger Koordination, funktionaler Standardisierung und normativer Begrenzung offener Entwicklung operationalisieren.
+
+**Merksatz:** Mediokratie ist nicht die Existenz des Durchschnitts, sondern seine Erhebung zur Autorität.
