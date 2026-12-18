@@ -67,3 +67,66 @@ Use fictional school systems and compare three versions of the same story. One d
 Success confined to the familiar route would support transmission of specific knowledge. Better navigation after both changes would support transfer of a strategy. If only stated ambition changes, the proposed saving in search effort remains unconfirmed. This tests a mechanism without using parental occupation as a proxy for a child’s prospects.
 
 See the [companion Manager Theory discussion](https://github.com/carstenbund/surplus-sim1/blob/main/research/01-manager-surplus.md#the-inherited-vantage-point-as-a-form-of-surplus).
+
+## 7. A counter-image — inherited vantage point and Surplus accumulated through direct exposure
+
+*18 December 2026 · Thought experiment from the Manager’s perspective*
+
+Return to the two children in the refugee camp. We first asked what the doctor’s child could see by drawing on a parent’s experience. Reverse the question. **What has the labourer’s child had occasion to learn that protection may have kept outside the other child’s experience?**
+
+### One refusal, two routes
+
+Imagine the children a few years older. They want to attend a course outside the camp. At the registration desk they hear, “There are no places left.”
+
+The doctor’s child remembers a parent explaining how admissions work. Is the course full, or has registration closed? Is there a waiting list? Who can authorise a late admission? A refusal that might have ended the enquiry becomes the beginning of a sequence of questions. The child has inherited a vantage point from which an administrative decision has a visible history and a possible next step.
+
+The labourer’s child has been here before. Last time, the list was full but two enrolled pupils failed to appear. The child watched the instructor ask the person who takes attendance to find replacements. Today the child recognises that person, asks when attendance is taken and arranges to be nearby. A previous disappointment has left behind knowledge of when an opportunity becomes available and who will know about it first.
+
+Now suppose someone offers to secure a place and says, “You can do me a favour later.” On an earlier occasion, a small favour turned into an obligation whose terms became clear only when it was difficult to refuse. The child now asks what will be expected in return before accepting. A Manager observing only the hesitation might see distrust. The child may be examining the terms of a dependency.
+
+### What “street smarts” compresses
+
+Consider the specific judgments each child might bring to the next encounter. Either child could acquire entries from either column.
+
+| Situation | What a parent may have made visible | What repeated exposure may have taught |
+|---|---|---|
+| A request is refused | Which decision can be reviewed and how to ask for reasons | Whether the person speaking has the power to resolve it and when to return |
+| An introduction is offered | How a recommendation makes a stranger’s competence recognisable | Whose reputation stands behind the introduction and what reciprocity may be expected |
+| A disagreement develops | How to seek a second opinion without closing the first route | When a change of tone or the arrival of an audience makes it prudent to withdraw |
+| Help is needed | How to describe an ambition so someone can offer useful support | How much vulnerability to disclose, to whom and in what order |
+| A rule appears flexible | Who may grant an exception and what evidence they require | When others have negotiated safely and who bore the cost when an attempt failed |
+| Resources are scarce | Which present sacrifice might preserve a future qualification | How to arrange a temporary exchange while retaining enough to manage tomorrow |
+
+The distinction concerns how an advantage was acquired. A parent can transmit street knowledge. A child can learn institutional procedures by repeatedly dealing with an office. A family’s occupation alone establishes neither child’s competence.
+
+### What protection can conceal
+
+A parent might say, “Never accept help from strangers.” The child experiences the lost opportunities each time the rule applies. If the rule works, the experiences that would explain its protective value may never occur. The restriction is easy to observe. Its benefit is harder to judge.
+
+When the child discards the rule, permission to engage can expand immediately. Judging an unfamiliar offer may take considerably longer to learn. The developmental task is to retain the useful protection while gaining enough discrimination to accept some offers, clarify others and decline the rest. “What would I owe you?” may eventually replace a blanket refusal.
+
+This qualifies the [Garden of Eden principle](2026-10-25-garden-of-eden-recursive-enabling-environments.md). Protection can release the time required for specialisation while removing occasions to practise particular judgments. Direct exposure also carries costs. It can exhaust a Manager or reinforce an expectation that no longer fits. The thought experiment gives no reason to assume hardship reliably produces competence.
+
+### Where the Surplus lies
+
+The doctor’s child can draw on experience accumulated before their own incarnation. The labourer’s child can draw on the retained results of encounters they personally had to manage. **Direct exposure can build a vantage point that the next generation may inherit.**
+
+To locate the [operational Surplus](surplus-working-definition.md), follow the consequences. Did knowing when to return release a day otherwise spent waiting? Did clarifying a favour preserve time the child would have owed someone else? Did either child retain a choice they could exercise independently? Count the capacity that remains available after immediate requirements and commitments. Keep the cost of acquiring that knowledge visible too.
+
+### When the two Managers evaluate each other
+
+One child’s ease in approaching an official may appear arrogant to the other. The ability to negotiate informally may look manipulative. Reserve may appear superior, generosity naïve and caution hostile. Before attributing the response to character, ask what the person recognised and what they thought would happen next.
+
+For each [encounter](2026-12-18-recognition-and-self-presentation.md), preserve enough detail to reconstruct the judgment.
+
+1. Under what circumstances was this response acquired?
+2. What requirement made it useful?
+3. Which signal activated it here?
+4. What consequence did the Manager anticipate?
+5. What did the Manager do?
+6. How effective was that response in its original setting?
+7. What happened when it was carried into this setting?
+8. How did the other Manager interpret it?
+9. What might lead either Manager to revise their judgment?
+
+The question left open is how much of what we call character in a first encounter is our interpretation of a navigational strategy whose history we cannot see.
