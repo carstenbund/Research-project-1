@@ -10,6 +10,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 ## Documents
 
+- [Encounter questionnaire v0.2](research/2026-12-18-encounter-questionnaire-v0.2.md) — permission, desire and the conditions for contact across social settings.
+
 - [Conditions of contact and perception of an encounter](research/2026-12-18-conditions-of-contact-and-encounter-questionnaires.md) — underlying research questions, two participant questionnaires and guidance for comparing independent accounts.
 
 - [Recognition and self-presentation in a semi-preprogrammed encounter](research/2026-12-18-recognition-and-self-presentation.md) — how a Manager’s presentation can elicit the response they later treat as evidence.
