@@ -157,4 +157,171 @@ The formation of society must also accommodate inherited relationships, collecti
 
 **Individual maintenance makes surplus possible. Saving preserves resources and future capacity. Conscious anticipation and directed investment can construct conditions for future surplus. Bidirectional evaluation makes alignment possible. Repeated alignment can become accumulated coherence. Maintained accumulated coherence becomes a societal enabling environment, which changes the operating conditions of individual Managers.**
 
-The foundational status records the author's theoretical decision; it does not convert the proposed mechanism into an empirically established universal law.
+This takes us considerably further into the foundations of Manager Theory. We have established the importance of the vantage point. We now need to examine how the Manager constructs an understanding of the environment from a necessarily incomplete vantage point.
+
+The Manager must navigate a reality whose governing relationships are largely invisible.
+
+1. The necessity of interpolation
+
+A Manager encounters only a fraction of the events, dependencies and mechanisms that constitute their environment. Nevertheless, decisions have to be made continuously.
+
+The Manager must therefore construct assumptions about:
+
+* What exists beyond the observable environment.
+* Which events are causally connected.
+* Which regularities can be relied upon.
+* Which entities possess agency.
+* Which actions will produce desirable consequences.
+* Which possibilities remain undiscovered.
+* Which governing principles organize the whole.
+
+This requires interpolation between observations, extrapolation beyond experience and inference about hidden causes.
+
+The requirement to navigate precedes the acquisition of reliable knowledge.
+
+2. Recognition strategies
+
+We could provisionally distinguish several strategies available to a Manager.
+
+Strategy	Underlying assumption
+Repetition	What happened repeatedly will happen again.
+Analogy	Similar configurations produce similar consequences.
+Imitation	What works for another Manager may work for me.
+Authority	Another Manager possesses superior knowledge.
+Tradition	Accumulated experience has preserved reliable instructions.
+Agency attribution	An intentional entity is responsible for an event.
+Metaphysical interpretation	An underlying invisible order connects observable events.
+Experimentation	Governing relationships can be discovered through intervention.
+Statistical inference	Regularities can be extracted from accumulated observations.
+Scientific inquiry	Competing explanations can be systematically examined and corrected.
+
+These strategies can coexist within the same individual.
+
+A scientist may employ experimental reasoning professionally, inherited cultural assumptions socially and religious interpretations existentially.
+
+3. The construction of missing causality
+
+Your astrology example is particularly revealing.
+
+The stars exhibit remarkable regularity. Their movements are observable, predictable and historically useful for orientation and seasonal anticipation.
+
+A Manager might extend this recognized regularity into domains where causal relationships remain unknown.
+
+The question becomes how far a successfully recognized pattern can legitimately be extended.
+
+Observation	Potential extension
+Celestial movements accompany seasonal changes	Celestial movements govern individual destiny
+Intentional agents produce observable changes	Unexplained changes originate from invisible agents
+Social authorities establish rules	A universal authority establishes natural and moral rules
+Certain behaviours precede favourable outcomes	Ritual repetition secures favourable outcomes
+
+The extensions can provide explanatory coherence without establishing causal validity.
+
+This is a critical distinction within your theory of accumulated coherence.
+
+The accumulation of coherence does not necessarily constitute the accumulation of truth.
+
+An internally coherent explanatory system can persist, reproduce and govern behaviour while containing substantial errors about its environment.
+
+4. Culture as an inherited explanatory environment
+
+We previously established that a child inherits a vantage point. We can now extend this.
+
+The child also inherits an existing collection of explanations for why the world behaves as it does.
+
+This includes:
+
+* Causal assumptions.
+* Categories of recognizable entities.
+* Expectations of regularity.
+* Interpretations of misfortune.
+* Models of human behaviour.
+* Accepted authorities.
+* Methods of verification.
+* Boundaries of legitimate inquiry.
+
+The nearest culture provides an immediately available explanatory system at comparatively low acquisition cost.
+
+Constructing an independent interpretation of reality would require enormous expenditure of time, energy and investigative capacity.
+
+Cultural inheritance is therefore also an economic solution to the limitations of individual examination.
+
+5. The unknown private theories of Managers
+
+Your observation that we do not even know what theories people construct deserves its own research direction.
+
+We generally know considerably more about publicly articulated philosophical, scientific and religious systems than about the private causal models through which individual people navigate their daily existence.
+
+An individual Manager may privately operate under assumptions such as:
+
+* Good behaviour will eventually be rewarded.
+* Wealth indicates superior competence.
+* Misfortune occurs in sequences.
+* Powerful people know what they are doing.
+* Institutions can be trusted.
+* Institutions are inherently deceptive.
+* Personal success attracts hostility.
+* Certain opportunities are intended for people like me.
+* Certain opportunities are inaccessible to people like me.
+
+These assumptions may have never been explicitly formulated by the Manager themselves.
+
+Nevertheless, they participate in the selection and rejection of possible actions.
+
+We might call these implicit theories of the operating environment.
+
+6. The relationship between surplus and examination
+
+Reliable recognition is costly.
+
+Activity	Required capacity
+Accepting an inherited explanation	Limited additional examination
+Observing a regularity	Time and attention
+Comparing explanations	Access to alternatives
+Testing an assumption	Resources and tolerance for failure
+Rejecting a culturally established explanation	Potential social and material independence
+Developing an independent theory	Sustained investigative surplus
+Establishing scientific institutions	Collective and intergenerational surplus
+
+This suggests another mechanism through which surplus can compound.
+
+Surplus can permit more extensive examination of governing relationships. Improved recognition can subsequently produce more effective navigation and further surplus.
+
+However, surplus can equally finance the preservation and elaboration of erroneous explanations. Correction mechanisms remain essential.
+
+7. A recursive model of recognition
+
+flowchart TD
+    A[Observable environment] --> B[Incomplete observations]
+    C[Inherited cultural explanations] --> D[Construction of a causal model]
+    B --> D
+    D --> E[Anticipation of possibilities]
+    E --> F[Navigation and action]
+    F --> G[Experienced consequences]
+    G --> H[Evaluation]
+    H --> I[Confirmation or revision]
+    I --> D
+    I --> J[Transmission to other Managers]
+    J --> C
+
+The decisive question is what happens when experienced consequences contradict the existing explanation.
+
+Does the Manager revise the explanation, reinterpret the observation, introduce an additional invisible cause or abandon further examination?
+
+Each response produces a different trajectory of accumulated coherence.
+
+8. Connection to consciousness
+
+If consciousness is a sophisticated navigation device, then one of its central requirements is the construction of a sufficiently reliable representation of an incompletely observable environment.
+
+Imagination supplies candidate explanations. Experience supplies opportunities for correction. Culture supplies previously constructed models. Surplus determines part of the available capacity for examination.
+
+This leads to a working proposition:
+
+Every Manager must navigate under conditions of incomplete causal knowledge. To sustain coherent action, the Manager constructs, inherits or adopts explanatory models that interpolate between observations and anticipate otherwise invisible relationships within the environment.
+
+And an even more fundamental distinction:
+
+The Manager needs an explanation sufficient to continue navigation. Whether that explanation accurately represents the governing relationships of reality is a separate question.
+
+This opens a substantial field of investigation into the origins of religion, superstition, ideology, scientific reasoning and ordinary personal belief through a common navigational requirement, while preserving the differences in their methods, purposes and reliability.
