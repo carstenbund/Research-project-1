@@ -10,6 +10,8 @@ Research notes on **symbolic entities**, response profiles, social judgment, reg
 
 ## Documents
 
+- [Recognition and self-presentation in a semi-preprogrammed encounter](research/2026-12-18-recognition-and-self-presentation.md) — how a Manager’s presentation can elicit the response they later treat as evidence.
+
 - [Recognition, finite allocation and character](research/2026-12-18-recognition-allocation-and-character.md) — working index of 172 activities and conditions across 13 domains, with questions for examining private beliefs and recurring priorities.
 
 - [How one Manager’s imagination becomes another’s environment](research/2026-12-16-preconfigured-paths-and-navigation.md) — educational and professional paths, recognition of future eligibility and action before admission.
