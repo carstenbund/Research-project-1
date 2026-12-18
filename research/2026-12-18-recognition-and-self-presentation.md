@@ -52,3 +52,7 @@ In a paired exercise, give participants the same ambiguous opening. Record the f
 If guardedness varies with the approach while the first Manager attributes it entirely to the other person’s character, the exercise gives us a way to study misattributed confirmation. If the response remains stable across approaches, the proposed influence of presentation is weaker in that setting. Neither outcome alone establishes what caused the original hesitation.
 
 One question remains especially important for navigation. **Can I recognise my own contribution to the situation while I am still in a position to change it?**
+
+## Follow-up research
+
+[Conditions of contact and perception of an encounter](2026-12-18-conditions-of-contact-and-encounter-questionnaires.md) explores when a Manager is open to contact and includes two questionnaires for independent accounts.
